@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academy & Coaches | Velocity Performance Academy</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="shortcut icon" href="./media/favicon.ico" type="image/x-icon">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Redaction+10:ital,wght@0,400;0,700;1,400&family=Redaction:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="bg-[#070b07] font-['Inter'] text-white antialiased scroll-smooth overflow-x-hidden">
+
+    <header class="sticky top-0 z-50 border-b border-white/10 bg-[#070b07]/95 backdrop-blur">
+        <div class="relative mx-auto flex h-[78px] max-w-[1112px] items-center justify-between px-5 lg:px-0">
+            <a href="./index.html" class="flex items-center gap-2.5" aria-label="Velocity Performance Academy">
+                <span class="relative flex h-[38px] w-[52px] items-center justify-center">
+                    <span class="absolute inset-0 -skew-x-[14deg] bg-[#d9ff3f]"></span>
+                    <span
+                        class="relative font-['Barlow_Condensed'] text-[28px] font-black leading-none text-[#070b07]">V</span>
+                </span>
+                <span class="flex flex-col">
+                    <span
+                        class="font-['Barlow_Condensed'] text-[24px] font-extrabold uppercase leading-[0.9] tracking-tight">Velocity</span>
+                    <span
+                        class="mt-1 font-['Archivo'] text-[7px] font-extrabold uppercase leading-none tracking-[0.2em]">Performance
+                        Academy</span>
+                </span>
+            </a>
+
+            <!-- Nav Section -->
+            <nav class="hidden items-center gap-[23px] lg:flex">
+                <a href="./index.html"
+                    class="font-['Archivo'] text-[11px] font-extrabold uppercase tracking-[0.08em] hover:text-[#d9ff3f]">Home</a>
+                <a href="./SportsandPrograms.html"
+                    class="font-['Archivo'] text-[11px] font-extrabold uppercase tracking-[0.08em] hover:text-[#d9ff3f]">Sports
+                    &amp; Programs</a>
+                <a href="#academy"
+                    class="font-['Archivo'] text-[11px] font-extrabold uppercase tracking-[0.08em] hover:text-[#d9ff3f]">Academy
+                    &amp; Coaches</a>
+                <a href="./EventsandAchievements.html"
+                    class="font-['Archivo'] text-[11px] font-extrabold uppercase tracking-[0.08em] hover:text-[#d9ff3f]">Events
+                    &amp; Achievements</a>
+                <a href="./AdmissionandContact.html"
+                    class="flex h-[46px] items-center border border-[#d9ff3f] px-[18px] font-['Archivo'] text-[11px] font-extrabold uppercase tracking-[0.08em] text-[#d9ff3f] hover:bg-[#d9ff3f] hover:text-[#070b07]">Admissions
+                    &amp; Contact ↗</a>
+            </nav>
+
+            <!-- Small screen menu -->
+            <details class="group lg:hidden">
+                <summary
+                    class="flex h-11 w-11 cursor-pointer list-none flex-col items-center justify-center gap-[5px] border border-[#d9ff3f] [&::-webkit-details-marker]:hidden"
+                    aria-label="Menu">
+                    <span class="block h-[2px] w-5 bg-[#d9ff3f]"></span>
+                    <span class="block h-[2px] w-5 bg-[#d9ff3f]"></span>
+                    <span class="block h-[2px] w-5 bg-[#d9ff3f]"></span>
+                </summary>
+                <div
+                    class="absolute left-0 right-0 top-[78px] flex flex-col gap-5 border-b border-white/10 bg-[#070b07] px-5 py-6">
+                    <a href="./index.html" class="font-['Archivo'] text-[12px] font-extrabold uppercase tracking-[0.08em]">Home</a>
+                    <a href="./SportsandPrograms.html" class="font-['Archivo'] text-[12px] font-extrabold uppercase tracking-[0.08em]">Sports
+                        &amp;
+                        Programs</a>
+                    <a href="./AcademyandCoches.html" class="font-['Archivo'] text-[12px] font-extrabold uppercase tracking-[0.08em]">Academy
+                        &amp; Coaches</a>
+                    <a href="./EventsandAchievements.html" class="font-['Archivo'] text-[12px] font-extrabold uppercase tracking-[0.08em]">Events
+                        &amp;
+                        Achievements</a>
+                    <a href="./AdmissionandContact.html" class="flex h-[46px] items-center justify-center border border-[#d9ff3f] 
+          font-['Archivo'] text-[11px] font-extrabold uppercase tracking-[0.08em] text-[#d9ff3f]">Admissions &amp;
+                        Contact ↗</a>
+                </div>
+            </details>
+
+        </div>
+    </header>
+    <div class="academy">
+
+
+        <!-- 1. the academy -->
+        <div class="pt-[115px] px-[5%] pb-[100px]
+                bg-[radial-gradient(ellipse_at_80%_30%,#274314_0%,#0b1309_52%,#060b05_90%)]
+                border-b border-[#314126]">
+            <h1 class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[5px] uppercase">
+                02 / WHO WE ARE</h1>
+            <div class="sportsdetails flex">
+                <h1
+                    class="font-[Barlow_Condensed,Impact,sans-serif] font-[900] text-[clamp(56px,13vw,150px)] leading-none tracking-[-0.04em] uppercase text-white">
+                    THE <span class="text-[#d9ff3f]">ACADEMY.</span>
+                </h1>
+            </div>
+
+            <div class="sportspra">
+                <h3 class="text-[#7a7c73] font-[Inter,Arial,sans-serif] font-[600] text-[18px] tracking-wide">
+                    A performance-minded community where effort matters, potential is nurtured and every session is
+                    anan<br class="hidden md:block"> opportunity to grow.</h3>
+            </div>
+        </div>
+
+
+        <!-- 2. philo -->
+        <div class="pt-[115px] px-[5%] pb-[100px] bg-[#0a0f08] border-b border-[#314126]">
+            <h1 class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[5px] uppercase">
+                OUR PHILOSOPHY</h1>
+            <h1
+                class="font-[Barlow_Condensed,Impact,sans-serif] font-[900] text-[clamp(64px,6.3vw,120px)] leading-none tracking-tight uppercase text-white">
+                BUILT DIFFERENT.
+            </h1>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center mt-10">
+                <p
+                    class="text-[#c9cbc4] font-[Inter,Arial,sans-serif] font-[400] text-[20px] leading-[1.85] max-w-[720px]">
+                    Velocity Performance Academy brings together focused coaching, physical development and an
+                    athlete-first mindset. We believe meaningful progress comes from showing up, working hard and
+                    learning every day.
+                </p>
+
+                <h1 class="font-[Barlow_Condensed,Impact,sans-serif] font-[900] text-[clamp(80px,11vw,210px)] leading-[0.8] tracking-tight uppercase text-[#dfff3f]
+            [text-shadow:0_0_22px_rgba(223,255,63,0.35)]">
+                    NO<br>LIMITS.
+                </h1>
+            </div>
+        </div>
+
+
+        <!-- 3. the velocity way -->
+        <div class="pt-[115px] px-[5%] pb-[100px] bg-black border-b border-[#314126]">
+            <h1 class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[5px] uppercase">
+                WHAT DRIVES US</h1>
+            <div class="sportsdetails flex">
+                <h1
+                    class="font-[Barlow_Condensed,Impact,sans-serif] font-[900] text-[clamp(64px,6.3vw,120px)] leading-none tracking-tight uppercase text-white">
+                    THE VELOCITY WAY.</span>
+                </h1>
+            </div>
+            <br>
+            <div class="sportcard grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div>
+                    <div class="w-full border border-[#33412a] min-h-[250px] bg-[#121b0e] leading-loose hover:bg-[#1a2a11]
+             shadow-lg p-6 relative overflow-hidden
+            group transition-all duration-500">
+                        <div class="absolute top-0 left-0 h-[3px] w-0 bg-[#d9ff3f]
+         group-hover:w-full transition-all duration-500">
+                        </div>
+                        <h3
+                            class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[1px] uppercase">
+                            01 / VELOCITY
+                        </h3>
+                        <br>
+                        <i class="fa-solid fa-user-check absolute top-6 right-6 text-[#d9ff3f] text-[22px]"></i>
+                        <h3 class="font-[500] text-[30px]
+                            font-[Barlow_Condensed,Impact,sans-serif]
+                            text-white leading-tight
+                            transition-all duration-500 ease-in-out
+                            group-hover:translate-x-3
+                            group-hover:text-[#d9ff3f]">Athlete-first approach</h3>
+
+                        <p class="text-[#7a7c73] font-[Inter,Arial,sans-serif] font-[400] text-[15px] tracking-wide ">
+                            Training shaped around each athlete’s goals, abilities and development.
+                        </p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="w-full border border-[#33412a] min-h-[250px] bg-[#121b0e] leading-loose hover:bg-[#1a2a11]
+             shadow-lg p-6 relative overflow-hidden
+            group transition-all duration-500">
+                        <div class="absolute top-0 left-0 h-[3px] w-0 bg-[#d9ff3f]
+         group-hover:w-full transition-all duration-500">
+                        </div>
+                        <h3
+                            class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[1px] uppercase">
+                            02 / VELOCITY
+                        </h3>
+                        <i class="fa-solid fa-chart-line absolute top-6 right-6 text-[#d9ff3f] text-[22px]"></i>
+                        <br>
+                        <h3 class="font-[500] text-[30px]
+                            font-[Barlow_Condensed,Impact,sans-serif]
+                            text-white leading-tight
+                            transition-all duration-500 ease-in-out
+                            group-hover:translate-x-3
+                            group-hover:text-[#d9ff3f]">Progress through practice</h3>
+
+                        <p class="text-[#7a7c73] font-[Inter,Arial,sans-serif] font-[400] text-[15px] tracking-wide ">
+                            Focus on fundamentals, consistency and measurable improvement.
+                        </p>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="w-full border border-[#33412a] min-h-[250px] bg-[#121b0e] leading-loose hover:bg-[#1a2a11]
+             shadow-lg p-6 relative overflow-hidden
+            group transition-all duration-500">
+                        <div class="absolute top-0 left-0 h-[3px] w-0 bg-[#d9ff3f]
+         group-hover:w-full transition-all duration-500">
+                        </div>
+                        <h3
+                            class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[1px] uppercase">
+                            03 / VELOCITY
+                        </h3>
+                        <i class="fa-solid fa-people-group absolute top-6 right-6 text-[#d9ff3f] text-[22px]"></i>
+                        <br>
+                        <h3 class="font-[500] text-[30px]
+                            font-[Barlow_Condensed,Impact,sans-serif]
+                            text-white leading-tight
+                            transition-all duration-500 ease-in-out
+                            group-hover:translate-x-3
+                            group-hover:text-[#d9ff3f]">Stronger together</h3>
+
+                        <p class="text-[#7a7c73] font-[Inter,Arial,sans-serif] font-[400] text-[15px] tracking-wide ">
+                            A motivating environment built around discipline, support and teamwork.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- 4. take next step -->
+        <div class="pt-[115px] px-[5%] pb-[100px]
+                bg-[radial-gradient(ellipse_at_80%_30%,#274314_0%,#0b1309_52%,#060b05_90%)]
+                border-b border-[#314126]">
+            <h1 class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[5px] uppercase">
+                TAKE THE NEXT STEP
+            </h1>
+            <div class="sportsdetails flex">
+                <h1
+                    class="font-[Barlow_Condensed,Impact,sans-serif] font-[900] text-[clamp(56px,12vw,150px)] leading-none tracking-[-0.04em] uppercase text-white">
+                    BECOME PART OF IT .
+                </h1>
+            </div>
+            <br>
+            <div class="sportspra">
+                <a href="./AdmissionandContact.html" class="inline-block border bg-[#d9ff3f] border-[#d9ff3f] text-black
+               px-15 py-3 font-black tracking-wider relative overflow-hidden group cursor-pointer
+               hover:bg-white hover:text-black !font-[700] text-[14px]
+               transition-all duration-300
+               hover:shadow-[1px_3px_5px_#d9ff3f]">
+                    JOIN THE MOVEMENT ↗
+                    <span
+                        class="absolute top-0 -left-full h-full w-1/2 bg-white/40 -skew-x-12 group-hover:left-full transition-all duration-700"></span>
+                </a>
+            </div>
+        </div>
+
+
+        <!-- 5. guided to grow -->
+        <div class="pt-[115px] px-[5%] pb-[100px] bg-black border-b border-[#314126]">
+            <h1 class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[5px] uppercase">
+                COACHING APPROACH</h1>
+            <div class="sportsdetails ">
+                <h1
+                    class="font-[Barlow_Condensed,Impact,sans-serif] font-[900] text-[clamp(64px,6.3vw,120px)] leading-none tracking-tight uppercase text-white">
+                    GUIDED TO GROW.
+                </h1>
+                <div class="w-full py-10 ">
+                    <!-- 1. assess -->
+                    <div class="flex flex-col gap-3 md:flex-row md:justify-between md:items-center py-8 border-b border-[#314126] w-full leading-loose hover:bg-[#d9ff3f0a]
+                        shadow-lg px-6 relative overflow-hidden
+                        group transition-all ">
+                        <div class="absolute bottom-0 left-0 h-[3px] w-0 bg-[#d9ff3f]
+                             group-hover:w-full ">
+                        </div>
+                        <div>
+                            <h3
+                                class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[1px] uppercase">
+                                <i class="fa-solid fa-magnifying-glass mr-2"></i>01 / ASSESS
+                            </h3>
+                            <h3
+                                class="text-white text-[28px] font-black uppercase font-[Barlow_Condensed,Impact,sans-serif] tracking-wider">
+                                Understand the Athlete
+                            </h3>
+                        </div>
+                        <p
+                            class="text-[#7a7c73] font-[Inter,Arial,sans-serif] font-[400] text-[15px] tracking-wide md:max-w-[380px]">
+                            Start with goals, current abilities and areas for improvement.</p>
+                    </div>
+
+                    <!-- 2. develop -->
+                    <div class="flex flex-col gap-3 md:flex-row md:justify-between md:items-center py-8 border-b border-[#314126] w-full leading-loose hover:bg-[#d9ff3f0a]
+                        shadow-lg px-6 relative overflow-hidden
+                        group transition-all ">
+                        <div class="absolute bottom-0 left-0 h-[3px] w-0 bg-[#d9ff3f]
+                             group-hover:w-full ">
+                        </div>
+                        <div>
+                            <h3
+                                class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[1px] uppercase">
+                                <i class="fa-solid fa-person-running mr-2"></i>02 / DEVELOP
+                            </h3>
+                            <h3
+                                class="text-white text-[28px] font-black uppercase font-[Barlow_Condensed,Impact,sans-serif] tracking-wider">
+                                Train With Intention
+                            </h3>
+                        </div>
+                        <p
+                            class="text-[#7a7c73] font-[Inter,Arial,sans-serif] font-[400] text-[15px] tracking-wide md:max-w-[380px]">
+                            Practice technique, discipline and fitness through purposeful sessions.</p>
+                    </div>
+
+                    <!-- 3. refine -->
+                    <div class="flex flex-col gap-3 md:flex-row md:justify-between md:items-center py-8 border-b border-[#314126] w-full leading-loose hover:bg-[#d9ff3f0a]
+                        shadow-lg px-6 relative overflow-hidden
+                        group transition-all ">
+                        <div class="absolute bottom-0 left-0 h-[3px] w-0 bg-[#d9ff3f]
+                             group-hover:w-full ">
+                        </div>
+                        <div>
+                            <h3
+                                class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[1px] uppercase">
+                                <i class="fa-solid fa-arrows-rotate mr-2"></i>03 / REFINE
+                            </h3>
+                            <h3
+                                class="text-white text-[28px] font-black uppercase font-[Barlow_Condensed,Impact,sans-serif] tracking-wider">
+                                Review Progress
+                            </h3>
+                        </div>
+                        <p
+                            class="text-[#7a7c73] font-[Inter,Arial,sans-serif] font-[400] text-[15px] tracking-wide md:max-w-[380px]">
+                            Build confidence through feedback and consistent development.</p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+
+
+        <!-- 6. spac to improv -->
+        <div class="pt-[125px] px-[9%] pb-[135px] bg-[#0a0f08]">
+            <h1 class="text-[#d9ff3f] font-[Inter,Arial,sans-serif] font-[900] text-[11px] tracking-[4px] uppercase">
+                TRAINING ENVIRONMENT</h1>
+            <h1
+                class="font-[Barlow_Condensed,Impact,sans-serif] font-[900] text-[clamp(64px,6vw,115px)] leading-none tracking-tight uppercase text-white">
+                SPACE TO IMPROVE.
+            </h1>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-[22px] mt-10">
+
+                <div class="border border-[#2b3a20] min-h-[300px] pb-8 bg-[#141b10] px-[43px] pt-[78px] relative overflow-hidden group
+            hover:bg-[#1a2a11] transition-all duration-500">
+                    <div
+                        class="absolute top-0 left-0 h-[3px] w-0 bg-[#d9ff3f] group-hover:w-full transition-all duration-500">
+                    </div>
+                    <h3 class="font-[Barlow_Condensed,Impact,sans-serif] font-[700] text-[40px] leading-none uppercase text-white
+                transition-all duration-500 group-hover:text-[#d9ff3f]">Practice Areas</h3>
+
+                    <p class="mt-5 text-[#c9cbc4] font-[Inter,Arial,sans-serif] font-[400] text-[16px] leading-[31px]">
+                        Dedicated space for drills and fundamental skill development.</p>
+                </div>
+
+                <div class="border border-[#2b3a20] min-h-[300px] pb-8 bg-[#141b10] px-[43px] pt-[78px] relative overflow-hidden group
+            hover:bg-[#1a2a11] transition-all duration-500">
+                    <div
+                        class="absolute top-0 left-0 h-[3px] w-0 bg-[#d9ff3f] group-hover:w-full transition-all duration-500">
+                    </div>
+                    <h3 class="font-[Barlow_Condensed,Impact,sans-serif] font-[700] text-[40px] leading-none uppercase text-white
+                transition-all duration-500 group-hover:text-[#d9ff3f]">Fitness Zones</h3>
+                    <p class="mt-5 text-[#c9cbc4] font-[Inter,Arial,sans-serif] font-[400] text-[16px] leading-[31px]">
+                        Areas for mobility, strength and conditioning activities.</p>
+                </div>
+
+                <div class="border border-[#2b3a20] min-h-[300px] pb-8 bg-[#141b10] px-[43px] pt-[78px] relative overflow-hidden group
+            hover:bg-[#1a2a11] transition-all duration-500">
+                    <div
+                        class="absolute top-0 left-0 h-[3px] w-0 bg-[#d9ff3f] group-hover:w-full transition-all duration-500">
+                    </div>
+                    <h3 class="font-[Barlow_Condensed,Impact,sans-serif] font-[700] text-[40px] leading-none uppercase text-white
+                transition-all duration-500 group-hover:text-[#d9ff3f]">Team Learning</h3>
+                    <p class="mt-5 text-[#c9cbc4] font-[Inter,Arial,sans-serif] font-[400] text-[16px] leading-[31px]">
+                        A supportive environment for collaboration and progress.</p>
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+    <footer
+        class="relative overflow-hidden border-t border-[#2a3a1f] bg-[#070b07] bg-[radial-gradient(circle_at_100%_10%,rgba(60,90,20,0.45),transparent_28%)]">
+        <div class="mx-auto max-w-[961px] px-5 pt-14 lg:px-0 lg:pt-[68px]">
+            <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-[320px_216px_250px_1fr] lg:gap-0">
+                <div>
+                    <a href="./index.html" class="flex items-center gap-2.5" aria-label="Velocity Performance Academy">
+                        <span class="relative flex h-[38px] w-[52px] items-center justify-center">
+                            <span class="absolute inset-0 -skew-x-[14deg] bg-[#d9ff3f]"></span>
+                            <span
+                                class="relative font-['Barlow_Condensed'] text-[28px] font-black leading-none text-[#070b07]">V</span>
+                        </span>
+                        <span class="flex flex-col">
+                            <span
+                                class="font-['Barlow_Condensed'] text-[24px] font-extrabold uppercase leading-[0.9] tracking-tight">Velocity</span>
+                            <span
+                                class="mt-1 font-['Archivo'] text-[7px] font-extrabold uppercase leading-none tracking-[0.2em]">Performance
+                                Academy</span>
+                        </span>
+                    </a>
+                    <p class="mt-[30px] max-w-[280px] text-[14px] leading-6 text-[#a3aa9f]">Train with purpose. Push
+                        past limits. Build the mindset to keep moving forward.</p>
+                    <a href="./AdmissionandContact.html"
+                        class="mt-[34px] inline-flex h-[43px] items-center gap-6 border border-[#d9ff3f] px-4 font-['Archivo'] text-[11px] font-extrabold uppercase tracking-[0.08em] text-[#d9ff3f] hover:bg-[#d9ff3f] hover:text-[#070b07] ">Join
+                        the Movement <span class="text-[10px]">↗</span></a>
+                </div>
+
+                <div>
+                    <h4 class="font-['Archivo'] text-[11px] font-extrabold uppercase tracking-[0.15em] text-[#d9ff3f]">
+                        Explore</h4>
+                    <ul class="mt-[27px] space-y-[11px] text-[14px] text-[#e8ece4]">
+                        <li><a href="./index.html" class="hover:text-[#d9ff3f]">Home</a></li>
+                        <li><a href="./SportsandPrograms.html" class="uppercase hover:text-[#d9ff3f]">Sports &amp;
+                                Programs</a></li>
+                        <li><a href="#academy" class="uppercase hover:text-[#d9ff3f]">Academy &amp; Coaches</a></li>
+                        <li><a href="./EventsandAchievements.html" class="uppercase hover:text-[#d9ff3f]">Events &amp;
+                                Achievements</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-['Archivo'] text-[11px] font-extrabold uppercase tracking-[0.15em] text-[#d9ff3f]">
+                        Train With Us</h4>
+                    <ul class="mt-[27px] space-y-[11px] text-[14px] text-[#e8ece4]">
+                        <li><a href="#" class="hover:text-[#d9ff3f]">Cricket Training</a></li>
+                        <li><a href="#" class="hover:text-[#d9ff3f]">Strength &amp; Conditioning</a></li>
+                        <li><a href="#" class="hover:text-[#d9ff3f]">Performance Development</a></li>
+                        <li><a href="./AdmissionandContact.html" class="hover:text-[#d9ff3f]">Join the Academy</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-['Archivo'] text-[11px] font-extrabold uppercase tracking-[0.15em] text-[#d9ff3f]">
+                        Connect</h4>
+                    <p class="mt-[27px] text-[14px] text-[#a3aa9f]">Ready for your next chapter?</p>
+                    <a href="./AdmissionandContact.html"
+                        class="mt-4 inline-block text-[14px] text-[#e8ece4] hover:text-[#d9ff3f]">Send an
+                        Enquiry <span class="text-[10px]">↗</span></a>
+
+                </div>
+            </div>
+
+            <div class="mt-16 flex items-end justify-center overflow-hidden lg:mt-[76px]" aria-hidden="true">
+                <span class="select-none whitespace-nowrap font-['Barlow_Condensed'] text-[clamp(72px,15vw,190px)] 
+        font-black uppercase leading-[0.85] tracking-[-0.06em] text-[#16210f]">No Limits</span>
+                <span
+                    class="mb-[2%] ml-1 inline-block h-[clamp(14px,2.4vw,34px)] w-[clamp(14px,2.4vw,34px)] rounded-full bg-[#d9ff3f]"></span>
+            </div>
+
+            <div
+                class="mt-12 flex flex-col items-start justify-between gap-4 border-t border-white/15 py-7 font-['Archivo'] text-[10px] font-bold uppercase tracking-[0.12em] text-[#a3aa9f] sm:flex-row sm:items-center lg:mt-[46px]">
+                <p>© 2026 Velocity Performance Academy. All rights reserved.</p>
+                <a>Built to move forward ↗</a>
+                <a href="#" class="font-extrabold text-[#d9ff3f]">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
